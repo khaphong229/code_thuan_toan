@@ -27,6 +27,6 @@ int main()
 {
     cin >> n >> k;
     long long res=solve(n, k);
-    cout << "Số cấu hình tổ hợp chập " << k << " của " << n << " là "  << res << endl;
+    cout << res << endl;
     return 0;
 }
